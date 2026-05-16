@@ -1,0 +1,64 @@
+.main-container{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    height: 100vh;
+    background-color:#ffffff;
+    align-items: center;
+
+}
+
+.counter-heading{
+    text-align: center;
+    font-family: "Roboto";
+    font-weight: 800;
+    color: #2d3a35;
+    font-size:38px;
+}
+
+.counter-value{
+    color:#c20a72;
+    font-weight: bold;
+
+}
+
+.description{
+     font-family: "Roboto";
+  color: #2d3a35;
+  font-size: 16px;
+  margin-top: 10px;
+}
+
+
+
+.button{
+  background-color: #007bff;
+  color: #ffffff;
+  border: none;
+  border-radius: 5px;
+  padding: 10px 20px;
+  font-family: "Roboto";
+  cursor: pointer;
+  outline: none;
+  margin-top: 20px;
+}
+
+
+@media screen and (max-width:767px){
+    .counter-heading{
+        font-size: 32px;
+
+    }
+    .description{
+        font-size: 14px;
+    }
+}
+
+@media screen and (min-width:768px){
+    .counter-heading{
+        font-size: 52px;
+    }
+    .description{
+        font-size: 20px;
+    }
+}
