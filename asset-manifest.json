@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/clickcounterapplication/static/css/main.bf1fbd7c.css",
+    "main.js": "/clickcounterapplication/static/js/main.d3129140.js",
+    "static/js/453.0d9850bf.chunk.js": "/clickcounterapplication/static/js/453.0d9850bf.chunk.js",
+    "index.html": "/clickcounterapplication/index.html",
+    "main.bf1fbd7c.css.map": "/clickcounterapplication/static/css/main.bf1fbd7c.css.map",
+    "main.d3129140.js.map": "/clickcounterapplication/static/js/main.d3129140.js.map",
+    "453.0d9850bf.chunk.js.map": "/clickcounterapplication/static/js/453.0d9850bf.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.bf1fbd7c.css",
+    "static/js/main.d3129140.js"
+  ]
+}
